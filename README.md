@@ -1,8 +1,8 @@
-# Sax
+# Aussacha Dintawong
 
-**AI Engineer · Data Scientist**
+**AI Engineer & Data Scientist**
 
-Building intelligent systems through AI, Machine Learning & Data Engineering.
+[View portfolio →](https://aussachaa.github.io/portfolio/)
 
 I enjoy turning ideas and data into practical applications — from machine learning and analytics to LLM-powered tools, automation, and dependable data workflows.
 
@@ -35,12 +35,3 @@ I build and explore projects across these areas:
 - **Workflow Automation** — integrations connecting tools, data, and services
 
 Some projects are maintained in private repositories; descriptions here intentionally avoid exposing internal implementation details.
-
-### Find Me
-
-- **GitHub:** [@Aussachaa](https://github.com/Aussachaa)
-- **Portfolio:** [aussachaa.github.io/portfolio](https://aussachaa.github.io/portfolio/)
-
----
-
-*Building · Learning · Sharing*
