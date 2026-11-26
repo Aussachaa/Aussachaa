@@ -1,16 +1,46 @@
-## Hi there 👋
+# Sax
 
-<!--
-**Aussachaa/Aussachaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Engineer · Data Scientist**
 
-Here are some ideas to get you started:
+Building intelligent systems through AI, Machine Learning & Data Engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy turning ideas and data into practical applications — from machine learning and analytics to LLM-powered tools, automation, and dependable data workflows.
+
+---
+
+### Focus
+
+- **Applied AI** — LLM applications, RAG, and AI agents
+- **Machine Learning** — predictive modeling and customer analytics
+- **Data Science** — analysis, experimentation, and data-driven decisions
+- **Data Engineering** — SQL, data pipelines, and workflow automation
+
+### Tech Stack
+
+| Area | Tools & Technologies |
+|---|---|
+| Languages | Python · SQL |
+| AI / ML | Machine Learning · LangChain |
+| Data | Pandas · Data Analytics |
+| Engineering | Docker · PostgreSQL · Git |
+| Automation | n8n |
+
+### Selected Work
+
+I build and explore projects across these areas:
+
+- **Customer Analytics** — segmentation and machine-learning workflows
+- **LLM Applications** — retrieval-based assistants and applied AI workflows
+- **AI Infrastructure** — containerized environments for local AI development
+- **Workflow Automation** — integrations connecting tools, data, and services
+
+Some projects are maintained in private repositories; descriptions here intentionally avoid exposing internal implementation details.
+
+### Find Me
+
+- **GitHub:** [@Aussachaa](https://github.com/Aussachaa)
+- **Portfolio:** [aussachaa.github.io/portfolio](https://aussachaa.github.io/portfolio/)
+
+---
+
+*Building · Learning · Sharing*
